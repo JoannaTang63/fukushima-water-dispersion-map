@@ -1,0 +1,7 @@
+.validation/
+*.tgz
+preview.html
+preview_component.js
+plume_check*.png
+map_preview.svg
+ne_110m_land.geojson
